@@ -1,0 +1,36 @@
+In the Campaign tab, you can build custom campaigns.
+
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/2ce12540-46ea-4c52-af12-381266a36ce9)
+
+# Things to note
+* Encounters in a campaign are frozen so the enemies and treasure will not change.
+* Events can also be added, but this is mostly as another way of knowing what was drawn when.
+* There is no limit on the length of the campaign nor the number of duplicate cards that can be added, though I haven't tested with extremely large campaigns.
+
+# Buttons
+## Add to Campaign
+Adds the selected encounter, event, or boss to the campaign list.
+
+## Remove Card
+Removes the selected card in the campaign list from the campaign list.
+
+## Export to PDF
+Exports all non-boss cards to a PDF that can be printed.  The layout is reasonably efficient, but different types won't be mixed in the PDF (e.g. v2 encounters won't appear on the same page as v1 encounters).  The layout should fit both US Letter and A4 size paper, but I haven't personally tested A4.
+
+## Move Up
+Moves the selected card up one space in the campaign list.
+
+## Move Down
+Moves the selected card down one space in the campaign list.
+
+## Load Campaign
+Loads a DSBG-Shuffle campaign file.  These are JSON files and there is validation around them so loading will fail if the data is not what is expected.  This should be stable but I won't guarantee that campaign files will work between versions of DSBG-Shuffle.
+
+## Save Campaign
+Saves the current campaign to a file.  It gets saved as a JSON file that is mostly human readable, but it uses IDs for enemies rather than names.
+
+## Select Boss
+This is a dropdown menu of bosses, sorted by boss type (mini, main, mega) and then sorted alphabetically.
+
+## Add Boss
+Adds the selected boss data card in the Select Boss dropdown to the campaign.
