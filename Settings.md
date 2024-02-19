@@ -5,15 +5,20 @@ Where to find settings:
 
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/3bc594db-462e-4f63-95f5-73b3a543c14d)
 
+
 ## Enabled Expansions
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/18d036b0-5111-414f-b7bc-b5d55c0aecb7)
 
-This is a list of sets and expansions.  Enabled expansions determine which enemies are available for DSBG-Shuffle to use.  In general, you should enable the expansions you own but it's up to you.  You need at least one "core set" enabled.  This list interacts with the Enabled Enemies tab to keep them in sync.
+This is a list of sets and expansions.  Enabled expansions determine which enemies are available for DSBG-Shuffle to use.  In general, you should enable the expansions you own but it's up to you.  You need at least one "core set" enabled.  This list interacts with the Enabled Enemies tab to keep them in sync - changes that happen in one tab will be reflected in the other.  Note that an expansion with any enemies enabled in the Enabled Enemies tab will show as enabled here.
+
 
 ## Enabled Enemies
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/2cbe2948-869e-4030-99dd-b8d9599adcfb)
 
 This is a list of enemies under their respective set/expansion.  You can enable or disable specific enemies here.  Disabled enemies will not show up in encounters.  This is useful for creating thematic groupings of enemies (for example, adding the Bonewheel Skeleton from Painted World of Ariamis to the rest of the enemies in Tomb of Giants).  This list is kept in sync with the Enabled Expansions, so you only have to make the change in one tab.  Note that an expansion with any enemies enabled will show as enabled on the Enabled Expansions tab.
+
+You can put yourself in a position in which a custom set of enemies results in no encounters being shown in the main encounters tab.  This means that you've been too restrictive and will need to enable some more enemies.
+
 
 ## Characters Being Played
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/b96b38fb-0c1a-461e-9fcb-1fbf4ec877a8)
@@ -24,6 +29,7 @@ In this section, you select which characters are playing the campaign.  This doe
 
 You cannot select more than four characters at a time and must select at least one.
 
+
 ## Treasure Swap Options
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/20c0f351-ab12-4f19-92c3-ff138c5bbdc0)
 
@@ -32,6 +38,7 @@ Some v2 encounters provide specific items are rewards.  Since someone may not ha
 * Tier Based: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played and groups treasure into 3 even tiers.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) from the same tier as the original treasure.
 * Generic Treasure: Instead of displaying a specific treasure, this option will display "[encounter level]x Treasure" instead.
 * Original: Only displays the original treasure.
+
 
 ## Encounters Shown
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/fc147332-7cc6-4c27-a61e-a00dbfbdae55)
