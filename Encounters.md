@@ -8,3 +8,19 @@ Encounters are grouped under their respective set/expansion and encounter level.
 * Pressing "s" on your keyboard.
 
 Which encounters are shown is highly dependent on the settings (see the Settings page for more details).
+
+### Mimics
+As of The Sunless City, there are now 3 Mimics.  Unfortunately, the Hungry Mimic and the Sunless City Mimic have the same enemy icon, so I changed the Hungry Mimic slightly to include an Explorers icon.  Here are the icons:
+
+The Sunless City Mimic
+
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/f95712cb-be44-4274-8b6e-04293ea51c09)
+
+Hungry Mimic
+
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/83dd65aa-8bfa-430c-bca7-3fe2db0e5699)
+
+Voracious Mimic
+
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/71432d81-ae4e-447d-97cb-a51fb002af77)
+
