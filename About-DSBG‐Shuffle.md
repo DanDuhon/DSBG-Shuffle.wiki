@@ -1,0 +1,1 @@
+DSBG-Shuffle is a project for Dark Souls The Board Game that started with the desire to mix and match enemies from different expansions, but especially between the v1 content and the v2 content.
