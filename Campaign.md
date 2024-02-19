@@ -8,29 +8,29 @@ In the Campaign tab, you can build custom campaigns.
 * There is no limit on the length of the campaign nor the number of duplicate cards that can be added, though I haven't tested with extremely large campaigns.
 
 # Buttons
-## Add to Campaign
+### Add to Campaign
 Adds the selected encounter, event, or boss to the campaign list.
 
-## Remove Card
+### Remove Card
 Removes the selected card in the campaign list from the campaign list.
 
-## Export to PDF
+### Export to PDF
 Exports all non-boss cards to a PDF that can be printed.  The layout is reasonably efficient, but different types won't be mixed in the PDF (e.g. v2 encounters won't appear on the same page as v1 encounters).  The layout should fit both US Letter and A4 size paper, but I haven't personally tested A4.
 
-## Move Up
+### Move Up
 Moves the selected card up one space in the campaign list.
 
-## Move Down
+### Move Down
 Moves the selected card down one space in the campaign list.
 
-## Load Campaign
+### Load Campaign
 Loads a DSBG-Shuffle campaign file.  These are JSON files and there is validation around them so loading will fail if the data is not what is expected.  This should be stable but I won't guarantee that campaign files will work between versions of DSBG-Shuffle.
 
-## Save Campaign
+### Save Campaign
 Saves the current campaign to a file.  It gets saved as a JSON file that is mostly human readable, but it uses IDs for enemies rather than names.
 
-## Select Boss
+### Select Boss
 This is a dropdown menu of bosses, sorted by boss type (mini, main, mega) and then sorted alphabetically.
 
-## Add Boss
+### Add Boss
 Adds the selected boss data card in the Select Boss dropdown to the campaign.
