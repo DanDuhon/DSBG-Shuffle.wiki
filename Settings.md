@@ -24,7 +24,7 @@ You can put yourself in a position in which a custom set of enemies results in n
 
 In this section, you select which characters are playing the campaign.  This does actually get used.
 * The number of characters (between 1 and 4) is used in determining which enemies are added to encounters.  This is because enemies with node attacks are more dangerous when there are more characters.
-* Which specific characters can also be used when swapping out treasure rewards.  See the Treasure Swap Options section for more details.
+* Which specific characters can also be used when swapping out treasure rewards.  See the [https://github.com/DanDuhon/DSBG-Shuffle/wiki/Settings#treasure-swap-options](Treasure Swap Options) section for more details.
 
 You cannot select more than four characters at a time and must select at least one.
 
