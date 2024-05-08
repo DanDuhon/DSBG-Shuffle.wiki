@@ -32,7 +32,7 @@ You cannot select more than four characters at a time and must select at least o
 # Treasure Swap Options
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/20c0f351-ab12-4f19-92c3-ff138c5bbdc0)
 
-Some v2 encounters provide specific items are rewards.  Since someone may not have that item available, the program provides options for swapping them out:
+Some V2 encounters provide specific items as rewards.  Since someone may not have that item available, the program provides options for swapping them out:
 * Similar Soul Cost: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) with a similar soul cost (usually within 10%) of the original treasure.
 * Tier Based: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played and groups treasure into 3 even tiers.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) from the same tier as the original treasure.
 * Generic Treasure: Instead of displaying a specific treasure, this option will display "[encounter level]x Treasure" instead.
