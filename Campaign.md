@@ -17,7 +17,7 @@ Adds the selected encounter, event, or boss to the campaign list.  This button i
 Removes the selected card in the campaign list from the campaign list.
 
 ### Export to PDF
-Exports all non-boss cards to a PDF that can be printed.  The layout is reasonably efficient, but different types won't be mixed in the PDF (e.g. v2 encounters won't appear on the same page as v1 encounters).  The layout should fit both US Letter and A4 size paper, but I haven't personally tested A4.
+Exports all encounter cards to a PDF that can be printed (so no bosses, no events).  The layout is reasonably efficient, but different types won't be mixed in the PDF (e.g. v2 encounters won't appear on the same page as v1 encounters).  The layout should fit both US Letter and A4 size paper, but I haven't personally tested A4.
 
 ### Move Up
 Moves the selected card up one space in the campaign list.
