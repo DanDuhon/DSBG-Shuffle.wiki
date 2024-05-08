@@ -33,8 +33,8 @@ You cannot select more than four characters at a time and must select at least o
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/20c0f351-ab12-4f19-92c3-ff138c5bbdc0)
 
 Some V2 encounters provide specific items as rewards.  Since someone may not have that item available, the program provides options for swapping them out:
-* Similar Soul Cost: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) with a similar soul cost (usually within 10%) of the original treasure.
-* Tier Based: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played and groups treasure into 3 even tiers.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) from the same tier as the original treasure.
+* Similar Soul Cost: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played section.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) with a similar soul cost (usually within 10%) of the original treasure.
+* Tier Based: Items from Enabled Expansions have an average soul cost to equip calculated based on the characters selected in the Characters Being Played section and groups treasure into 3 even tiers.  This option will display a random available treasure of the same type (armor, hand item, or upgrade) from the same tier as the original treasure.
 * Generic Treasure: Instead of displaying a specific treasure, this option will display "[encounter level]x Treasure" instead.
 * Original: Only displays the original treasure.
 
@@ -42,7 +42,7 @@ Some V2 encounters provide specific items as rewards.  Since someone may not hav
 # Encounters Shown
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/fc147332-7cc6-4c27-a61e-a00dbfbdae55)
 
-This section allows you to enable or disable categories of encounters.  "V1 Encounters" are Dark Souls The Board Game, Darkroot, Iron Keep, and Executioner Chariot.  "V2 Encounters" cover all of the "new" sets, including The Painted World of Ariamis, Tomb of Giants, and The Sunless City.  "Level 4 Encounters" are just that, level 4 encounters.  Note that the level 4 encounters from Executioner Chariot are under the Level 4 Encounters, whereas the level 1-3 encounters from Executioner Chariot are under V1 Encounters.
+This section allows you to enable or disable categories of encounters.  "V1 Encounters" are Dark Souls The Board Game, Darkroot, Iron Keep, and Executioner Chariot.  "V2 Encounters" cover all of the "new" sets, including Painted World of Ariamis, Tomb of Giants, and The Sunless City.  "Level 4 Encounters" are just that, level 4 encounters.  Note that the level 4 encounters from Executioner Chariot are under the Level 4 Encounters, whereas the level 1-3 encounters from Executioner Chariot are under V1 Encounters.
 
 # Check For Updates
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/2e6e0cfe-fa78-4530-a84b-a8d5b6b8de0b)
