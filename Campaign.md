@@ -16,9 +16,6 @@ Adds the selected encounter, event, or boss to the campaign list.  This button i
 ### Remove Card
 Removes the selected card in the campaign list from the campaign list.
 
-### Export to PDF
-Exports all encounter cards to a PDF that can be printed (so no bosses, no events).  The layout is reasonably efficient, but different types won't be mixed in the PDF (e.g. v2 encounters won't appear on the same page as v1 encounters).  The layout should fit both US Letter and A4 size paper, but I haven't personally tested A4.
-
 ### Move Up
 Moves the selected card up one space in the campaign list.
 
@@ -30,6 +27,9 @@ Loads a DSBG-Shuffle campaign file.  These are JSON files and there is validatio
 
 ### Save Campaign
 Saves the current campaign to a file.  It gets saved as a JSON file that is mostly human readable, but it uses IDs for enemies rather than names.
+
+### Export to PDF
+Exports all encounter cards to a PDF that can be printed (so no bosses, no events).  The layout is reasonably efficient, but different types won't be mixed in the PDF (e.g. v2 encounters won't appear on the same page as v1 encounters).  The layout should fit both US Letter and A4 size paper, but I haven't personally tested A4.
 
 ### Add Mini Boss
 Adds a random mini boss to the campaign.  This is limited to the bosses presents in the sets enabled in settings.
