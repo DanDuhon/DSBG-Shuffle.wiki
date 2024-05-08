@@ -1,6 +1,6 @@
 In the Campaign tab, you can build custom campaigns.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/2ce12540-46ea-4c52-af12-381266a36ce9)
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/8b4a8b09-a038-46fc-b6dc-552f5b906b11)
 
 # Things to note
 * Encounters in a campaign are frozen so the enemies and treasure will not change.
