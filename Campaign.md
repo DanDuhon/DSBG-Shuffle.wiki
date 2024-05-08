@@ -9,7 +9,7 @@ In the Campaign tab, you can build custom campaigns.
 
 # Buttons
 ### Add to Campaign
-Adds the selected encounter, event, or boss to the campaign list.  This button contextual in the sense that the selected item must match the item that is displayed in the right pane in order to be added to the campaign.  For example, if you select an encounter, then navigate to the events tab (where an event card may or may not be selected), then click Add to Campaign, nothing will happen.  There are two contexts in which a card will be added to the campaign:
+Adds the selected encounter, event, or boss to the campaign list.  This button is contextual in the sense that the selected item must match the item that is displayed in the right pane in order to be added to the campaign.  For example, if you select an encounter, then navigate to the events tab (where an event card may or may not be selected), then click Add to Campaign, nothing will happen.  There are two contexts in which a card will be added to the campaign:
 * The right pane is displaying a card and you are in that card's tab (e.g. you have to be on the encounter tab to add the displayed encounter to the campaign).
 * The right pane is displaying a card and you are in the Campaign tab.
 
