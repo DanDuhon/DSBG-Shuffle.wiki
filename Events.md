@@ -23,7 +23,7 @@ Removes the selected event from the event deck.
 ### Reset Event Deck
 This is functionally equivalent to shuffling the drawn/discarded events into the event deck.
 ### Load Event Deck
-Load an event deck that had previously been saved.  This will replace any current event deck.  These are JSON files.  There's some validation around it.  It should be pretty stable I won't guarantee that a saved event deck will work between versions of the program.
+Load an event deck that had previously been saved.  This will replace any current event deck.  These are JSON files.  There's some validation around it.  It should be pretty stable but I won't guarantee that a saved event deck will work between versions of the program.
 ### Save Event Deck
 Saves the event deck to a JSON file that can be loaded later.  The drawn status and order of cards is maintained, as well as the order of the events in the deck.
 ### Draw Event Card
