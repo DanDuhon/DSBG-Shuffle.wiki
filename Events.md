@@ -7,6 +7,8 @@ I edited the Lost Envoy event slightly.  The original's last sentence reads, "Wh
 # Event List (top pane)
 This is where event cards are listed.  They are organized under their respective set/expansion and list how many of those cards are found in that set/expansion.  Clicking an event card in the list will display the card in the area to the right of the pane.
 
+## Buttons
+### Add Event
 Use the "Add Event" button on top of the pane to add the selected card(s) to the event deck.  You can also select one or more set/expansion and all cards contained will be added to the event deck.  Events in the deck are limited to the number of those cards found in a single set.  For example, Painted World of Ariamis, The Sunless City, and Tomb of Giants all contain two Firekeeper's Boon cards, but the event deck itself cannot contain more than two Firekeeper's Boon cards.  However, you can add as many duplicate events as you want to a campaign.
 
 # Event Deck (bottom pane)
