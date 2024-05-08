@@ -31,6 +31,15 @@ Loads a DSBG-Shuffle campaign file.  These are JSON files and there is validatio
 ### Save Campaign
 Saves the current campaign to a file.  It gets saved as a JSON file that is mostly human readable, but it uses IDs for enemies rather than names.
 
+### Add Mini Boss
+Adds a random mini boss to the campaign.  This is limited to the bosses presents in the sets enabled in settings.
+
+### Add Main Boss
+Adds a random main boss to the campaign.  This is limited to the bosses presents in the sets enabled in settings.
+
+### Add Mega Boss
+Adds a random mega boss to the campaign.  This is limited to the bosses presents in the sets enabled in settings.
+
 ### Select Boss
 This is a dropdown menu of bosses, sorted by boss type (mini, main, mega) and then sorted alphabetically.
 
