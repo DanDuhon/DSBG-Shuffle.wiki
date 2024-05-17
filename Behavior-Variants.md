@@ -1,4 +1,4 @@
-Work In Progress!
+Work In Progress!  This feature is not released yet.
 
 In this tab you can generate behavior variants for enemies, invaders, and bosses.
 
