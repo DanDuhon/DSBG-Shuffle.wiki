@@ -4,7 +4,22 @@ In this tab you can generate behavior variants for enemies, invaders, and bosses
 
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/cbb81927-b29c-4016-aca0-cd00cd7dc595)
 
-Difficulty modifier
+Variants can have higher health, armor, resist, damage, dodge difficulty, repeat, cause up to 2 conditions, and can do magic or physical damage.
+
+There are some things that don't change:
+* Threat level
+* Range
+* Movement (with the sort-of exception of repeat)
+* Target
+
+I felt that it was important for those aspects of enemy behavior to stay the same so you can have reasonable expectations about how an enemy acts.
+
+The original idea behind this was to be able to do a build-your-own NG+ (and beyond).  Here are some other ways you could use this:
+* Buff some weaker enemies/bosses for regular games (looking at you, Pursuer).
+* Build mini behavior decks for regular enemies.
+* Instead of a full NG+, you could build max level characters with any gear you want and do a boss rush, seeing how high you can push boss difficulty and still win.
+
+This is going to take some experimentation.  This is all based on my calculations for enemy difficulty and while I like how it works I'm not going to pretend like my numbers perfectly represent how difficult an enemy, invader, or boss is.  +100% should effectively be twice as hard, and that does mean that the calculated difficulty is double the original, but it may not feel like that at the table.  But you can use the numbers as a starting point and make adjustments from there.
 
 # Variant List (top pane)
 This is where variants are generated.  They are organized by type: Enemies, Invaders & Explorers Mimics, Mini Bosses, Main Bosses, and Mega bosses.  Only enemies that are from enabled expansions/sets in the settings will be shown here.  Selecting an enemy will display the data or behavior card that was selected in the area to the right of the pane.  Much like with encounters, you can click on the card or the selected row again to see a different variant, if one exists for the difficulty modifier that's been applied.  The second column shows the current modifier value applied, and the last column shows the maximum modifier value that exists.
@@ -31,6 +46,12 @@ Loads variants from a saved JSON file.
 This will save all locked variants to a PDF file so you can print them out.  The layout is fairly efficient and should work for both US Letter and A4 size paper.  The data cards for Ornstein & Smough will always appear on its own page.
 ### Summary to File
 Writes a text summary of what all locked variants are so if you don't want to print the card images, you could reference the summary instead.
+
+# FAQ
+### Why does [boss] only go up to [max difficulty]?
+There are a few reasons for this.  The biggest reason by far is that all behaviors are modified separately then combined if they have the same defensive modifications (I didn't want to have health/armor/resist changing based on the behavior) and are all in the same 20% bucket for difficulty increase.
+
+### 
 
 # Difficulty Reference
 This section is intended to help you out in figuring out what the numbers mean.
