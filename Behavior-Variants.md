@@ -2,7 +2,7 @@ Work In Progress!
 
 In this tab you can generate behavior variants for enemies, invaders, and bosses.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/0a9dec9d-c635-4dee-b857-d224cafc08e3)
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/cbb81927-b29c-4016-aca0-cd00cd7dc595)
 
 Difficulty modifier
 
