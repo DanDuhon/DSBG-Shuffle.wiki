@@ -29,6 +29,12 @@ In this section, you select which characters are playing the campaign.  This doe
 You cannot select more than four characters at a time and must select at least one.
 
 
+# Max Invaders Allowed
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/7bd420b0-b8dd-43b4-ac38-36c6a6813261)
+
+This is the maximum number of invaders that can be present in an encounter.  As of this writing, the most that can actually occur is 5.
+
+
 # Treasure Swap Options
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/20c0f351-ab12-4f19-92c3-ff138c5bbdc0)
 
