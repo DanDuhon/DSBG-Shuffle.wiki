@@ -9,9 +9,9 @@ At its core, this program displays encounter cards with different combinations o
 * Custom campaign creation
 * Event deck
 * Encounter card printing
+* Enemy/invader/boss variants
 
 # Roadmap
 Here are my current priorities in order:
 1. Support for official content as it becomes available.
-2. Refinements to the enemy and encounter scoring.
-3. Enemy tweaks to modify difficulty (original concept is to support NG+).
+2. Possibly a v2 campaign generator - I need to think about how to accomplish this without doubling the width of the display pane.
