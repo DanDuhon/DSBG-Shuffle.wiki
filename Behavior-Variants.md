@@ -28,7 +28,7 @@ This is where variants are generated.  They are organized by type: Enemies, Inva
 ### Difficulty Modifier
 In the box you can enter a number (maximum of 5 digits).  This represents how much more difficult the behavior will be if it is applied, as a percent.  If you enter 50 and apply it, the selected behavior(s) will be changed to be 50% more difficult than the base behavior(s).  These numbers are based on the same calculations I use to score regular enemies and swap them out in encounters.
 ### Apply Modifier
-This takes the modifier value in the Difficulty Modifier box and applies it to the selected item in the list and all child items.  The modifier is rounded up to the nearest 10% that has at least one variant.  If the current modifier ends up being lower than the number you entered, that means the current modifier is the maximum for that behavior.
+This takes the modifier value in the Difficulty Modifier box and applies it to the selected item in the list and all child items.  The modifier is rounded up to the nearest 10% that has at least one variant.  If the number in the current modifier column ends up being lower than the number you entered, that means the current modifier is the maximum for that behavior.
 ### Lock Variant
 This button saves the current variant in the bottom pane.  This is similar to adding an encounter to a campaign in the sense that the variant in the bottom pane won't be able to be changed.  Which variants are saved depends on what is selected.  All child items to the selection will also be saved, if there are any, so you can save all enemies at once if you want.
 
