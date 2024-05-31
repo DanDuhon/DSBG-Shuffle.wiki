@@ -93,7 +93,7 @@ These tables tell you for each enemy what modifier it needs to be roughly equiva
 ### Darkroot
 |  | Demonic Foliage | Mushroom Child | Mushroom Parent | Plow Scarecrow | Shears Scarecrow | Stone Guardian | Stone Knight |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Demonic Foliage |  | 60/60/60/60 | 640/690/750/820 | 10/10/10/10 | /10 | 610/670/720/790 | 380/380/380/380 | 
+| Demonic Foliage |  | 60/60/60/60 | 640/690/750/820 | 10/10/10/10 |  | 610/670/720/790 | 380/380/380/380 | 
 | Mushroom Child |  |  | 380/410/450/500 |  |  | 360/400/430/480 | 210/210/210/210 | 
 | Mushroom Parent |  |  |  |  |  |  |  | 
 | Plow Scarecrow |  | 40/40/40/40 | 560/610/660/720 |  |  | 530/580/630/690 | 330/330/330/330 | 
