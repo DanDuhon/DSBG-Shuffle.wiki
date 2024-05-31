@@ -18,4 +18,5 @@ Here are my current priorities in order:
 
 # Buy me a coffee (or beer)
 Unnecessary but always appreciated!
-![Untitled](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/27b2067f-d816-4a08-8c70-8e2f1625fd96)
+
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/8632482f-d1b4-445e-a553-3f837e62e7bf)
