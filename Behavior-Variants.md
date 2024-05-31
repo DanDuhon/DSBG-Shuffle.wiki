@@ -1,5 +1,3 @@
-Work In Progress!  This feature is not released yet.
-
 In this tab you can generate behavior variants for enemies, invaders, and bosses.
 
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/cbb81927-b29c-4016-aca0-cd00cd7dc595)
@@ -52,7 +50,8 @@ Writes a text summary of what all locked variants are so if you don't want to pr
 ### Why does [boss] only go up to [max difficulty]?
 There are a few reasons for this.  The biggest reason by far is that all behaviors are modified separately then combined if they have the same defensive modifications (I didn't want to have health/armor/resist changing based on the behavior) and are all in the same 10% bucket for difficulty increase.
 
-### 
+### The Pursuer's 0 dodge cards have 1 dodge instead, why?
+The way I calculate enemy difficulty uses v2 rules so those 0 dodge attacks are basically not attacks since you don't even have to use stamina to dodge in v2 unless you move a node.  The difficulty of a 0 dodge attack would be.. 0, meaning I'd have no baseline with which to compare the variants.  Yes, there are items out there that prevent you from dodging at all, but the math just doesn't make sense.  I assume that if SFG ever rereleases The Pursuer using v2 rules, he either won't have 0 dodge attacks or they'll force you to use stamina to dodge.  If that happens I'll make the change, but for now nobody is going to have 0 dodge attacks.
 
 # Difficulty Reference
 This section is intended to help you out in figuring out what the numbers mean.
