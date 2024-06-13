@@ -41,6 +41,6 @@ The following enemy special rules are reflected:
 ## Draw Card
 Draws the next card in the behavior deck.
 ## Heatup
-Triggers heatup, see .
+Triggers [heatup](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#heatup).
 ## Reset Deck
 Chooses a variant, if there is one (see [variant choosing](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#behavior-decks)).  Resets enemy health to its maximum value and generates a new behavior deck.
