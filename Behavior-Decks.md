@@ -1,0 +1,46 @@
+In this tab you can simulate behavior decks for bosses, invaders, and Explorers mimics.
+
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/105cf8e4-b3c2-47f2-aeda-7e50bee61b45)
+
+# Behavior Decks
+Behavior decks are generated automatically and will use variants (from the [Behavior Variants](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) tab) in the following order, if they exist:
+1. Locked variants (when the deck is reset, a set of locked variants will be chosen at random)
+2. Unlocked variant
+3. Default behavior
+
+When new variants are generated the deck will be reset, so avoid creating new variants while using the behavior deck!
+
+# Health Tracking
+You can also track health using the data card on the right side of the display pane.  You can do the following:
+* Left click the card to decrease health by 1
+* Hold Shift and left click to decrease health by 5
+* Right click to increase health by 1
+* Hold Ctrl and left click to increase health by 1
+* Hold Shift and right click to increase health by 5
+* Hold Shift and Ctrl and right click to increase health by 5
+
+_These bindings have not been tested on Linux or Mac._
+
+Health tracking is not available for The Four Kings.
+
+# Heatup
+Heatup can be triggered manually via the Heatup button or via health tracking.  When an enemy reaches their heatup point using health tracking, you will be asked if you want to heatup.  This cannot be undone except by resetting the deck, which will change the cards/order.  So be certain you actually want to heatup before clicking yes.
+
+The following enemy special rules are reflected:
+* Armorer Dennis - +1 dodge difficulty on all behavior cards after heatup
+* Maldron the Assassin - health set to max during heatup
+* Old Dragonslayer - can heatup up to 3 times but must be triggered manually via the heatup button
+* Dancer of the Boreal Valley - behavior cards shuffled into a new deck after a heatup card is drawn
+* Ornstein & Smough - health modifications are automatically performed during heatup
+* The Pursuer - +1 damage on all behavior cards after heatup
+* Old Iron King - +1 damage and dodge difficulty on Fire Beam cards after heatup
+* The Four Kings - "Royal Summons" is automated but must be triggered manually via the heatup button
+* Vordt of the Boreal Valley - The move and attack decks are separate entries and heat up separately
+
+# Buttons
+## Draw Card
+Draws the next card in the behavior deck.
+## Heatup
+Triggers heatup, see .
+## Reset Deck
+Chooses a variant, if there is one (see ).  Resets enemy health to its maximum value and generates a new behavior deck.
