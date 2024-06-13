@@ -1,6 +1,6 @@
 In the Campaign tab, you can build custom campaigns.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/8b4a8b09-a038-46fc-b6dc-552f5b906b11)
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/9ea715e9-7f24-4f25-bcd8-19fd32d9506d)
 
 # Things to note
 * Encounters in a campaign are frozen so the enemies and treasure will not change.
@@ -14,7 +14,7 @@ Adds the selected encounter, event, or boss to the campaign list.  This button i
 * The right pane is displaying a card and you are in the Campaign tab.
 
 ### Remove Card
-Removes the selected card in the campaign list from the campaign list.
+Removes the selected card in the campaign list from the campaign list.  You can remove multiple cards this way by selecting more (shift click or Ctrl-A).
 
 ### Move Up
 Moves the selected card up one space in the campaign list.
@@ -45,3 +45,21 @@ This is a dropdown menu of bosses, sorted by boss type (mini, main, mega) and th
 
 ### Add Boss
 Adds the selected boss data card in the Select Boss dropdown to the campaign.
+
+### V1 Campaign
+This button will automatically generate a full V1 campaign, including a mega boss if you have any active in the settings.
+
+### V2 Campaign
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/5bdfef69-4aaa-4ba3-917f-5b1d88ee45d1)
+
+This button will generate the next encounter in a V2 campaign, including a mega boss if you have any active in the settings.  For regular encounters, you will be given a choice between two encounters.  In other words, it simulates drawing encounters from the deck as needed.  Click the button again to generate the next encounter.
+Things to note about the V2 campaign generator:
+* You can manually add V1 encounters, additional encounters/bosses, and have encounter levels in the wrong order.  I don't feel the need to prevent that from happening.
+* There is no implementation for the event card Scout Ahead since the app doesn't track which encounter you're currently doing.  Here are my recommendations on how to resolve Scout Ahead:
+   * If the encounter space would be blank on the dashboard, add three random encounters of the appropriate level to the campaign.  Choose one to keep and remove the other two.
+   * If the encounter space would already have a card there, add a random encounter of the appropriate level to the campaign.  Choose whether to keep the new encounter or the existing one and remove the other (don't forget to move the newly added encounter to the right place in the list if you choose to keep it).
+
+### V2 Gravestone
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/b3fbc788-fa7c-4816-a11d-4fba439d5014)
+
+This button will simulate using a gravestone on the encounter deck.  You'll be shown the next encounter card that would be drawn and you can either discard it or return it to the top of the deck.
