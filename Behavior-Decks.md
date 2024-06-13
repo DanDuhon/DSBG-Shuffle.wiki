@@ -43,4 +43,4 @@ Draws the next card in the behavior deck.
 ## Heatup
 Triggers heatup, see .
 ## Reset Deck
-Chooses a variant, if there is one (see ).  Resets enemy health to its maximum value and generates a new behavior deck.
+Chooses a variant, if there is one (see [variant choosing](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks/_edit#behavior-decks)).  Resets enemy health to its maximum value and generates a new behavior deck.
