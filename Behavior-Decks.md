@@ -12,12 +12,12 @@ When new variants are generated the deck will be reset, so avoid creating new va
 
 # Health Tracking
 You can also track health using the data card on the right side of the display pane.  You can do the following:
-* Left click the card to decrease health by 1
-* Hold Shift and left click to decrease health by 5
-* Right click to increase health by 1
-* Hold Ctrl and left click to increase health by 1
-* Hold Shift and right click to increase health by 5
-* Hold Shift and Ctrl and right click to increase health by 5
+* Left click: -1 health
+* Shift left click: -5 health
+* Right click: +1 health
+* Ctrl left click: +1 health
+* Shift right click: +5 health
+* Shift Ctrl right click: +5 health
 
 _These bindings have not been tested on Linux or Mac._
 
