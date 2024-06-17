@@ -10,6 +10,18 @@ Behavior decks are generated automatically and will use variants (from the [Beha
 
 When new variants are generated the deck will be reset, so avoid creating new variants while using the behavior deck!
 
+The following enemy special rules are reflected:
+* Armorer Dennis: +1 dodge difficulty on all behavior cards after heatup.
+* Maldron the Assassin: Health set to max during heatup.
+* Paladin Leeroy: Can use Healing Talisman upon reaching 0 health.
+* Old Dragonslayer: Can heatup up to 3 times but must be triggered manually via the heatup button.
+* Dancer of the Boreal Valley: Behavior cards shuffled into a new deck after a heatup card is drawn.
+* Ornstein & Smough: Health modifications are automatically performed during heatup.
+* The Pursuer: +1 damage on all behavior cards after heatup.
+* Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heatup.
+* The Four Kings: "Royal Summons" heatup is automated but must be triggered manually via the heatup button.
+* Vordt of the Boreal Valley: The move and attack decks are separate entries.  You draw from them separately and they heat up separately.
+
 # Health Tracking
 You can also track health using the data card on the right side of the display pane.  You can do the following:
 * Left click: -1 health
@@ -25,17 +37,6 @@ Health tracking is not available for The Four Kings.
 
 # Heatup
 Heatup can be triggered manually via the Heatup button or via health tracking.  When an enemy reaches their heatup point using health tracking, you will be asked if you want to heatup.  This cannot be undone except by resetting the deck, which will change the cards/order.  So be certain you actually want to heatup before clicking yes.
-
-The following enemy special rules are reflected:
-* Armorer Dennis: +1 dodge difficulty on all behavior cards after heatup
-* Maldron the Assassin: health set to max during heatup
-* Old Dragonslayer: can heatup up to 3 times but must be triggered manually via the heatup button
-* Dancer of the Boreal Valley: behavior cards shuffled into a new deck after a heatup card is drawn
-* Ornstein & Smough: health modifications are automatically performed during heatup
-* The Pursuer: +1 damage on all behavior cards after heatup
-* Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heatup
-* The Four Kings: "Royal Summons" is automated but must be triggered manually via the heatup button
-* Vordt of the Boreal Valley: The move and attack decks are separate entries and heat up separately
 
 # Buttons
 ## Draw Card
