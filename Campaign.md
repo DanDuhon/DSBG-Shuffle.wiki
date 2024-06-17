@@ -54,10 +54,10 @@ This button will automatically generate a full V1 campaign, including a mega bos
 
 This button will generate the next encounter in a V2 campaign, including a mega boss if you have any active in the settings.  For regular encounters, you will be given a choice between two encounters.  In other words, it simulates drawing encounters from the deck as needed.  Click the button again to generate the next encounter.
 Things to note about the V2 campaign generator:
-* You can manually add V1 encounters, additional encounters/bosses, and have encounter levels in the wrong order.  I don't feel the need to prevent that from happening.
+* You can manually add V1 encounters, additional encounters/bosses, and have encounter levels in the wrong order.  I don't feel the need to prevent that from happening.  The button is smart enough that it will simply add whatever you still need, if anything.
 * There is no implementation for the event card Scout Ahead since the app doesn't track which encounter you're currently doing.  Here are my recommendations on how to resolve Scout Ahead:
-   * If the encounter space would be blank on the dashboard, add three random encounters of the appropriate level to the campaign.  Choose one to keep and remove the other two.
-   * If the encounter space would already have a card there, add a random encounter of the appropriate level to the campaign.  Choose whether to keep the new encounter or the existing one and remove the other (don't forget to move the newly added encounter to the right place in the list if you choose to keep it).
+   * If the next encounter space would be blank on the dashboard, add three random encounters of the appropriate level to the campaign.  Choose one to keep and remove the other two.
+   * If the next encounter space would already have a card there, add a random encounter of the appropriate level to the campaign.  Choose whether to keep the new encounter or the existing one and remove the other (don't forget to move the newly added encounter to the right place in the list if you choose to keep it).
 
 ### V2 Gravestone
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/b3fbc788-fa7c-4816-a11d-4fba439d5014)
