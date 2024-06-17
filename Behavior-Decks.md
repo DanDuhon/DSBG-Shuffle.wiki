@@ -15,9 +15,9 @@ You can also track health using the data card on the right side of the display p
 * Left click: -1 health
 * Shift left click: -5 health
 * Right click: +1 health
-* Ctrl left click: +1 health
 * Shift right click: +5 health
-* Shift Ctrl right click: +5 health
+* Ctrl left click: +1 health
+* Shift Ctrl left click: +5 health
 
 _These bindings have not been tested on Linux or Mac._
 
