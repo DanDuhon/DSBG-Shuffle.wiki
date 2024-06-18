@@ -5,7 +5,7 @@ In this tab you can simulate behavior decks for bosses, invaders, and Explorers 
 # Behavior Decks
 Behavior decks are generated automatically and will use variants (from the [Behavior Variants](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) tab) in the following order, if they exist:
 1. Locked variants (when the deck is reset, a set of locked variants will be chosen at random)
-   * When the deck is reset, a set of locked variants will be chosen at random. This set consists of all cards that share the same defensive variant - that is, the modifications that are on the data card rather than the behavior card. In general I recommend only keeping one variant in your locked list (per enemy you want modified) at a time when using this feature. That said, enemies can have greater variety if you lock multiple variants with the same defensive variant.
+   * When the deck is reset, a set of locked variants will be chosen at random. This set consists of all cards that share the same defensive variant - that is, the health, armor, and resist mods. In general I recommend only keeping one variant in your locked list (per enemy you want modified) at a time when using this feature. That said, enemies can have greater variety if you lock multiple variants with the same defensive variant.
 2. Unlocked variant
 3. Default behavior
 
