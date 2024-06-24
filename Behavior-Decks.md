@@ -9,7 +9,7 @@ Behavior decks are generated automatically and will use variants (from the [Beha
 2. Unlocked variant
 3. Default behavior
 
-When variants are generated (or removed) on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants while using the behavior deck!
+When variants are generated (or removed) on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants or removing existing ones while using the behavior deck!
 
 The following enemy special rules are reflected:
 * Armorer Dennis: +1 dodge difficulty on all behavior cards after heatup.
