@@ -4,14 +4,14 @@ In this tab you can simulate behavior decks for bosses, invaders, and Explorers 
 
 # Behavior Decks
 Behavior decks are generated automatically and will use variants (from the [Behavior Variants](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) tab) in the following order, if they exist:
-1. Locked variants (when the deck is reset, a set of locked variants will be chosen at random)
-   * When the deck is reset, a set of locked variants will be chosen at random. This set consists of all cards that share the same defensive variant - that is, the health, armor, and resist mods. In general I recommend only keeping one variant in your locked list (per enemy you want modified) at a time when using this feature. That said, enemies can have greater variety if you lock multiple variants with the same defensive variant.
+1. Locked variants
+   * When the deck is reset, a set of locked variants will be chosen at random. This set consists of all cards that share the same defensive variant - that is, the health, armor, and resist mods. If you want enemy behavior to remain consistent, keep only one variant in your locked list (per enemy you want modified) at a time when using this feature. If you want more variety, lock more variants.
 2. Unlocked variant
 3. Default behavior
 
-When variants are generated (or removed) on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants or removing existing ones while using the behavior deck!
+When variants are generated or removed on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants or removing existing ones while using the behavior deck!
 
-The following enemy special rules are reflected:
+The following enemy special rules are reflected on the behavior and/or cards:
 * Armorer Dennis: +1 dodge difficulty on all behavior cards after heatup.
 * Maldron the Assassin: Health set to max during heatup.
 * Paladin Leeroy: Can use Healing Talisman upon reaching 0 health.
@@ -20,8 +20,8 @@ The following enemy special rules are reflected:
 * Ornstein & Smough: Health modifications are automatically performed during heatup.
 * The Pursuer: +1 damage on all behavior cards after heatup.
 * Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heatup.
-* The Four Kings: "Royal Summons" heatup is automated but must be triggered manually via the heatup button.
-* Vordt of the Boreal Valley: The move and attack decks are separate entries.  You draw from them separately and they heat up separately.
+* The Four Kings: "Royal Summons" is automated but must be triggered manually via the heatup button.
+* Vordt of the Boreal Valley: The move and attack decks are separate entries in the list.  You draw from them separately and they heat up separately.
 
 # Health Tracking
 You can also track health using the data card on the right side of the display pane.  You can do the following:
