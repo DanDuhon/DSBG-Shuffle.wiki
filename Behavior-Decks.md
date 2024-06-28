@@ -12,14 +12,14 @@ Behavior decks are generated automatically and will use variants (from the [Beha
 When variants are generated or removed on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants or removing existing ones while using the behavior deck!
 
 The following enemy special rules are reflected on the behavior and/or cards:
-* Armorer Dennis: +1 dodge difficulty on all behavior cards after heatup.
-* Maldron the Assassin: Health set to max during heatup.
+* Armorer Dennis: +1 dodge difficulty on all behavior cards after heat up.
+* Maldron the Assassin: Health set to max during heat up.
 * Paladin Leeroy: Can use Healing Talisman upon reaching 0 health.
-* Old Dragonslayer: Can heatup up to 3 times but must be triggered manually via the heatup button.
-* Dancer of the Boreal Valley: Behavior cards shuffled into a new deck after a heatup card is drawn.
-* Ornstein & Smough: Health modifications are automatically performed during heatup.
-* The Pursuer: +1 damage on all behavior cards after heatup.
-* Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heatup.
+* Old Dragonslayer: Can heat up 3 times but must be triggered manually via the heat up button.
+* Dancer of the Boreal Valley: Behavior cards shuffled into a new deck after a heat up card is drawn.
+* Ornstein & Smough: Health modifications are automatically performed during heat up.
+* The Pursuer: +1 damage on all behavior cards after heat up.
+* Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heat up.
 * The Four Kings: "Royal Summons" will be triggered the first three times you draw a card when the deck is empty.  The next king will become available for health tracking.
 * Vordt of the Boreal Valley: The move and attack decks are separate entries in the list.  You draw from them separately and they heat up separately.
 
@@ -38,15 +38,15 @@ Health tracking is not available for regular enemies.
 
 Health tracking for The Four Kings is available below the data card.
 
-Health tracking for Vordt of the Boreal Valley will trigger heatup in the proper deck regardless of which one is selected.
+Health tracking for Vordt of the Boreal Valley will trigger heat up in the proper deck regardless of which one is selected.
 
-# Heatup
-Heatup can be triggered manually via the Heatup button or via health tracking.  When an enemy reaches their heatup point using health tracking, you will be asked if you want to heatup.  This cannot be undone except by resetting the deck, which will change the cards/order.  So be certain you actually want to heatup before clicking yes.
+# Heat Up
+Heat up can be triggered manually via the Heat up button or via health tracking.  When an enemy reaches their heat up point using health tracking, you will be asked if you want to heat up.  This cannot be undone except by resetting the deck, which will change the cards/order.  So be certain you actually want to heat up before clicking yes.
 
 # Buttons
 ## Draw Card
 Draws the next card in the behavior deck.
-## Heatup
-Triggers [heatup](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#heatup).
+## Heat Up
+Triggers [heat up](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#heat up).
 ## Reset Deck
 Chooses a variant, if there is one (see [variant choosing](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#behavior-decks)).  Resets enemy health to its maximum value and generates a new behavior deck.
