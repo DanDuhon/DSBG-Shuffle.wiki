@@ -35,7 +35,9 @@ You can also track health using the data card on the right side of the display p
 _These bindings have not been tested on Linux or Mac._
 
 Health tracking is not available for regular enemies.
+
 Health tracking for The Four Kings is available below the data card.
+
 Health tracking for Vordt of the Boreal Valley will trigger heatup in the proper deck regardless of which one is selected.
 
 # Heatup
