@@ -20,7 +20,7 @@ The following enemy special rules are reflected on the behavior and/or cards:
 * Ornstein & Smough: Health modifications are automatically performed during heatup.
 * The Pursuer: +1 damage on all behavior cards after heatup.
 * Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heatup.
-* The Four Kings: "Royal Summons" is automated but must be triggered manually via the heatup button.
+* The Four Kings: "Royal Summons" will be triggered the first three times you draw a card when the deck is empty.
 * Vordt of the Boreal Valley: The move and attack decks are separate entries in the list.  You draw from them separately and they heat up separately.
 
 # Health Tracking
@@ -34,7 +34,9 @@ You can also track health using the data card on the right side of the display p
 
 _These bindings have not been tested on Linux or Mac._
 
-Health tracking is not available for regular enemies or The Four Kings.
+Health tracking is not available for regular enemies.
+Health tracking for The Four Kings is available below the data card.
+Health tracking for Vordt of the Boreal Valley will trigger heatup in the proper deck regardless of which one is selected.
 
 # Heatup
 Heatup can be triggered manually via the Heatup button or via health tracking.  When an enemy reaches their heatup point using health tracking, you will be asked if you want to heatup.  This cannot be undone except by resetting the deck, which will change the cards/order.  So be certain you actually want to heatup before clicking yes.
