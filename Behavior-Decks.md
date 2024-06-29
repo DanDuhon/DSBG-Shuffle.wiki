@@ -34,7 +34,7 @@ You can also track health using the data card on the right side of the display p
 
 _These bindings have not been tested on Linux or Mac._
 
-Health tracking is not available for regular enemies.
+You can track the health of up to 8 of each regular enemy.
 
 Health tracking for The Four Kings is available below the data card.
 
@@ -50,3 +50,10 @@ Draws the next card in the behavior deck.
 Triggers [heat up](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#heat up).
 ## Reset Deck
 Chooses a variant, if there is one (see [variant choosing](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#behavior-decks)).  Resets enemy health to its maximum value and generates a new behavior deck.
+## Add Tracker
+Adds a health tracker for the selected regular enemy.  Up to 8 trackers can be added for each regular enemy.  Trackers will be removed if:
+- a difficulty modifier is applied for the enemy
+- a variant is removed for the enemy
+- the deck is reset
+## Remove Trackers
+Removes all health trackers for the selected enemy.
