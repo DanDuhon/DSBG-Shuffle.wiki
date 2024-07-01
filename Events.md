@@ -1,4 +1,4 @@
-In this tab you can build and manage an event card deck.
+In this tab you can build and manage an event card deck.  It works like a digital deck of cards.
 
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/2e61fb15-9359-4b92-9182-ff7985098a8e)
 
