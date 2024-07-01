@@ -1,11 +1,16 @@
 In this tab you can generate behavior variants for enemies, invaders, and bosses.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/cbb81927-b29c-4016-aca0-cd00cd7dc595)
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/90a86535-9363-4ed2-8478-5485976cc32b)
 
 Things that can change:
-* Up to +4 health (and heatup value)
+* Increased health levels 1-4
+  * Regular enemies
+    * 1 health: +1 health per health level
+    * 5 health: +2, 3, 5, 6 health per level, respectively
+    * 10 health: +2 health per health level
+  * All other enemies (e.g. invaders, bosses) get an extra 10% health and heat up value per health level
 * Up to +2 armor
-* Up to +1 resist
+* Up to +2 resist
 * Up to +4 damage
 * Up to +2 dodge difficulty
 * +1 repeat (even if they don't already have it)
@@ -40,6 +45,14 @@ This takes the modifier value in the Difficulty Modifier box and applies it to t
 ### Lock Variant
 This button saves the current variant in the bottom pane.  This is similar to adding an encounter to a campaign in the sense that the variant in the bottom pane won't be able to be changed.  Which variants are saved depends on what is selected.  All child items to the selection will also be saved, if there are any, so you can save all enemies at once if you want.
 
+## Dropdown Menus (top pane)
+These allow you to make rules around what modifications variants are allowed to have.  Each of these has 3 options: Allowed, Required, and Banned. 
+* Allowed means variants with this modification may or may not appear.
+* Required means variants must have this modification in order to appear.
+* Banned means variants with this modification will not appear.
+
+The maximum number of modifications per variant is four (with the slight exception that there are armor+resist and health+damage modifications that count as one).  If you attempt to apply a difficulty modifier to an enemy and nothing happens, you were too restrictive with your options.
+
 # Locked Variants (bottom pane)
 This is where variants that have been locked are stored.  They are organized the same way as the Variant List but these entries are frozen so they won't change, similar to the Campaign tab for encounters.
 
@@ -51,7 +64,7 @@ Saves all locked variants to a JSON file that can be loaded later.
 ### Load Variants
 Loads variants from a saved JSON file.
 ### Images to PDF
-This will save all locked variants to a PDF file so you can print them out.  The layout is fairly efficient and should work for both US Letter and A4 size paper.  The data cards for Ornstein & Smough will always appear on its own page.
+This will save all locked variants to a PDF file so you can print them out.  The layout is fairly efficient and should work for both US Letter and A4 size paper.
 ### Summary to File
 Writes a text summary of what all locked variants are so if you don't want to print the card images, you could reference the summary instead.
 
