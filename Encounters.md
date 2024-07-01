@@ -1,4 +1,4 @@
-This is information about the main encounters tab.
+Here you can view encounters with shuffled enemies in it.
 
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/64cccc14-91f7-4c79-a15f-d7f0f0785e3d)
 
