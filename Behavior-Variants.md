@@ -1,11 +1,11 @@
 In this tab you can generate behavior variants for enemies, invaders, and bosses.  You do this by specifying the percent difficulty increase you want and then applying that modifier to one or more enemies.  You can also require or ban certain categories of modifications to more fine tune the variants.
 
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/90a86535-9363-4ed2-8478-5485976cc32b)
+
 # Terminology
 * Behavior - What an enemy does during its activation.  Found either on a regular enemy's data card or on a boss/invader behavior card drawn from the behavior deck.
 * Variant - An enemy behavior that has been modified.
 * Difficulty Modifier - A number that represents a percent increase in calculated difficulty.  +50% difficulty modifier would create a variant that has a difficulty score 50% higher than the behavior normally has.
-
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/90a86535-9363-4ed2-8478-5485976cc32b)
 
 Things that can change:
 * Increased health levels 1-4
