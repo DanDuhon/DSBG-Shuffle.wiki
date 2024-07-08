@@ -21,7 +21,7 @@ The following enemy special rules are reflected on the behavior and/or cards:
 * Paladin Leeroy: Can use Healing Talisman upon reaching 0 health.
 * Old Dragonslayer: Can heat up 3 times but must be triggered manually via the heat up button.
 * Dancer of the Boreal Valley: Behavior cards shuffled into a new deck after a heat up card is drawn.
-* Great Grey Wolf Sif: All behavior cards become Limping Strike while Sif has 3 or fewer health.
+* Great Grey Wolf Sif: All behavior cards become Limping Strike while Sif has 3 health or less.
 * Ornstein & Smough: Health modifications are automatically performed during heat up.
 * The Pursuer: +1 damage on all behavior cards after heat up.
 * Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heat up.
