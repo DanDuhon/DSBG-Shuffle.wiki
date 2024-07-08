@@ -29,7 +29,7 @@ The following enemy special rules are reflected on the behavior and/or cards:
 * The Pursuer: +1 damage on all behavior cards after heat up.
 * Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heat up.
 * The Four Kings: "Royal Summons" will be triggered the first three times you draw a card when the deck is empty.  The next king will become available for health tracking.
-* Vordt of the Boreal Valley: The move and attack decks are separate entries in the list.  This is so you know how many cards are left in the deck.  The Draw Card button will draw from both decks regardless of which row is selected.  Heat up works for the appropriate deck regardless of which one is selected.
+* Vordt of the Boreal Valley: The move and attack decks are separate entries in the list.  This is so you know how many cards are left in each deck.  The Draw Card button will draw from both decks regardless of which row is selected.  Heat up works for the appropriate deck regardless of which one is selected.
 
 # Health Tracking
 You can also track health using the data card on the right side of the display pane.  You can do the following:
