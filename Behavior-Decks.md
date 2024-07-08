@@ -15,6 +15,9 @@ The following behavior cards are always visible when their respective boss is se
 * Gaping Dragon: Crawling Charge
 * Vordt of the Boreal Valley: Frostbreath
 
+Vordt's move behavior is the top left card and his attack behavior is the bottom left card.
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/3d76a055-b72e-42dd-94b7-e2e4e095a8d2)
+
 The following enemy special rules are reflected on the behavior and/or cards:
 * Armorer Dennis: +1 dodge difficulty on all behavior cards after heat up.
 * Maldron the Assassin: Health set to max during heat up.
@@ -39,9 +42,11 @@ You can also track health using the data card on the right side of the display p
 
 _These bindings have not been tested on Linux or Mac._
 
-You can track the health of up to 8 of each regular enemy.
+You can track the health of up to 8 of each regular enemy.  Only trackers for the selected enemy are displayed.
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/10201935-fe32-4e80-8187-2f5f79b6cb4c)
 
 Health tracking for The Four Kings is available below the data card.
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/4718a6dd-f9a9-4dd7-91df-711348064ba7)
 
 Health tracking for Vordt of the Boreal Valley will trigger heat up in the proper deck regardless of which one is selected.
 
