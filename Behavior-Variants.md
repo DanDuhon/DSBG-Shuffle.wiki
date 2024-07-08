@@ -14,6 +14,7 @@ Things that can change:
     * 5 health: +2, 3, 5, 6 health per level, respectively
     * 10 health: +2 health per health level
   * All other enemies (e.g. invaders, bosses) get an extra 10% health and heat up value per health level
+    * The Four Kings each get half the health bonus rounded up
 * Up to +2 armor
 * Up to +2 resist
 * Up to +4 damage
