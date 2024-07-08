@@ -1,6 +1,6 @@
 In this tab you can generate behavior variants for enemies, invaders, and bosses.  You do this by specifying the percent difficulty increase you want and then applying that modifier to one or more enemies.  You can also require or ban certain categories of modifications to more fine tune the variants.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/90a86535-9363-4ed2-8478-5485976cc32b)
+![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/67cee204-7799-402c-aaac-e32586fb686a)
 
 # Terminology
 * Behavior - What an enemy does during its activation.  Found either on a regular enemy's data card or on a boss/invader behavior card drawn from the behavior deck.
@@ -70,8 +70,6 @@ Saves all locked variants to a JSON file that can be loaded later.
 Loads variants from a saved JSON file.
 ### Images to PDF
 This will save all locked variants to a PDF file so you can print them out.  The layout is fairly efficient and should work for both US Letter and A4 size paper.
-### Summary to File
-Writes a text summary of what all locked variants are so if you don't want to print the card images, you could reference the summary instead.
 
 # FAQ
 ### Why does [boss] only go up to [max difficulty]?
