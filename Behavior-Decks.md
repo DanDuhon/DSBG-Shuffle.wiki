@@ -9,7 +9,11 @@ Behavior decks are generated automatically and will use variants (from the [Beha
 2. Unlocked variant
 3. Default behavior
 
-When variants are generated or removed on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants or removing existing ones while using the behavior deck!
+When variants are generated, locked, or removed on the [Behavior Variants tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) the deck will be reset, so avoid creating new variants or removing existing ones while using the behavior deck!
+
+The following behavior cards are always visible when their respective boss is selected so they can be referenced when needed:
+* Gaping Dragon: Crawling Charge
+* Vordt of the Boreal Valley: Frostbreath
 
 The following enemy special rules are reflected on the behavior and/or cards:
 * Armorer Dennis: +1 dodge difficulty on all behavior cards after heat up.
@@ -17,6 +21,7 @@ The following enemy special rules are reflected on the behavior and/or cards:
 * Paladin Leeroy: Can use Healing Talisman upon reaching 0 health.
 * Old Dragonslayer: Can heat up 3 times but must be triggered manually via the heat up button.
 * Dancer of the Boreal Valley: Behavior cards shuffled into a new deck after a heat up card is drawn.
+* Great Grey Wolf Sif: All behavior cards become Limping Strike while Sif has 3 or fewer health.
 * Ornstein & Smough: Health modifications are automatically performed during heat up.
 * The Pursuer: +1 damage on all behavior cards after heat up.
 * Old Iron King: +1 damage and dodge difficulty on Fire Beam cards after heat up.
@@ -53,7 +58,8 @@ Chooses a variant, if there is one (see [variant choosing](https://github.com/Da
 ## Add Tracker
 Adds a health tracker for the selected regular enemy.  Up to 8 trackers can be added for each regular enemy.  Trackers will be removed if:
 - a difficulty modifier is applied for the enemy
+- a variant is locked for the enemy
 - a variant is removed for the enemy
-- the deck is reset
+- the deck is reset via the Reset Deck button
 ## Remove Trackers
 Removes all health trackers for the selected enemy.
