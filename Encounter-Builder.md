@@ -1,0 +1,88 @@
+This tab allows you to create encounters without learning a more powerful tool such as Photoshop, Gimp, or Affinity Publisher.  To be clear, any of those tools are better for making encounter cards than this tool (and templates exist for creating DSBG encounter cards), but this tool should be able to do most of what you need in perhaps a simpler format.  I don't do a lot of validation in this tool.  For example, you can easily make text that doesn't fit in its place.  A lot of this will be changing something, then checking to see what it did.
+
+Custom encounters will show up in your [settings](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Settings) menu so the set can be toggled on or off.  When toggled on, encounters in that set will be displayed in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters) and can be chosen as a random encounter of the appropriate level.
+
+![image](https://github.com/user-attachments/assets/1daccc8c-49b7-454d-9193-d6ee4e8e270e)
+
+## Top Section
+This covers anything up to the first horizontal line.
+
+### New Encounter
+Sets all fields back to their default value (usually blank), except for custom icons.  All custom icons are disabled.
+### Apply Changes
+Recreate the encounter card image using all the current entries.  I know this is kind of a pain but I didn't want to recreate the image literally every time you hit a key.
+### Load Encounter
+Load an encounter file.  This has some validation around it so you likely can't import random files.
+### Save Encounter
+Saves the current encounter.  Custom encounters are saved in the lib/dsbg_shuffle_custom_encounters folder as the encounter name.  It _does not_ ask if you want to overwrite a duplicate file name so please be careful with your naming.  After saving, the time the save occurred is displayed under the button.  Custom icons that were not saved or do not have a position are not saved with the encounter.  Both the encounter data file (.json) and the card image (.jpg) are saved here.  Only the .jpg file needs to be present for the custom encounter to show up in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters).
+### Set Name
+This is the name of the set (or expansion, if you prefer) this encounter will be grouped under in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters).
+### Encounter Name
+The name of this encounter.  This will be what appears in the encounter list and the name used to save the encounter files.  
+### Encounter Level
+The level of the encounter.  Possible values are 1-4.
+### Number of Tiles
+The number of tiles in this encounter.  Possible values are 1-3.
+### Flavor Text
+The description of the encounter that can be read to provide some setting for the encounter.
+### Objective
+How to successfully complete the encounter.
+### Souls Reward Per Player
+This adds the "per player" icon to the rewards section (if there is text in the Souls Reward box) and shifts the text over to accommodate it.
+### Shortcut Reward
+Adds the "**Shortcut**" reward (in bold) to the rewards.
+### Souls Reward
+Adds "**Souls:**" (in bold) and whatever text is entered to the rewards section.
+### Search Reward
+Adds "**Search:**" (in bold) and whatever text is entered to the rewards section.
+### Draw Reward
+Adds "**Draw:**" (in bold) and whatever text is entered to the rewards section.
+### Trial Reward
+Adds "**Trial:**" (in bold) and whatever text is entered to the rewards section.
+### Keywords
+Adds text entered here in bold and italics to the Special Rules section.
+### Special Rules
+Adds text entered here to the Special Rules section (offset as needed for Keywords).
+### Tile Layout
+This is a dropdown menu that will show the tiles in the chosen configuration.  The configurations listed depends on the Encounter Level and Number of Tiles chosen.  This menu is searchable so you can type something in and the list will filter to items that contain what you typed in.
+
+## Middle Section - Tile and row-specific settings
+This covers everything between the first horizontal line and the second horizontal line.  Fields are specific to a tile and row.
+
+![image](https://github.com/user-attachments/assets/476c64c8-0862-468a-948f-0908d20effe0)
+
+### Selected Tile
+The tile you're currently editing.
+### Traps
+Whether the current tile has traps.
+### Starting Tile
+Whether the current tile is the starting tile.
+### Starting Nodes
+Which set of nodes are the starting nodes.  Only takes effect if the current tile is marked as the starting tile.
+### Selected Row
+The row you're currently editing.
+### Enemies Row x (x = the selected row)
+Three dropdown menus, one for each enemy in the row.  These menus are searchable so you can type something in and the list will filter to items that contain what you typed in.
+### Terrain Row x (x = the selected row)
+One dropdown menu for which terrain element is in this space.  This menu are searchable so you can type something in and the list will filter to items that contain what you typed in.
+
+## Bottom Section - Custom Icons
+This covers everything below the second horizontal line.  This section is for importing custom icons.  Custom icons can be imported for display in custom encounters.  Custom icons that are enabled are saved with the encounter.  Icons that are imported are saved in lib/dsbg_shuffle_custom_icon_images.  So if you want to share the editable encounter with people, you'll need to provide the custom icons too.  They are saved as [Icon Name]_[Icon size code].png.
+
+### Custom Icons
+A dropdown menu of saved icons associated with this encounter.  The selected icon's data will be displayed.
+### Delete Icon
+Deletes the current icon from the list of saved icons.  Does not delete the image in lib/dsbg_shuffle_custom_icon_images.
+### Icon Name
+The name of the icon.
+### Save Icon
+This saves the icon's data, adds it to the Custom Icons dropdown menu, and associates it with this encounter.  Icons that are saved and have position data are saved as part of the encounter.  The time the icon was saved is displayed to the right of the button after it has been saved.
+### Icon Size
+A dropdown menu listing the size options:
+* Enemy/Terrain - Used in the section of enemy and terrain icons.
+* Text - Good for using symbols instead of words, like Push or Bleed, in text fields.
+* Set Icon - Larger size that could be used for a set icon.
+### Choose Image
+This will ask you to pick an image to use for the icon and shrink it down to the appropriate size.
+### Position
+There are two boxes here, x and y.  Enter the coordinates for where the upper left corner of the icon will be placed.  As it says to the right of the text boxes, x is an integer between 0 and 400 and y is an integer between 0 and 685.  Both numbers will have to be entered and the icon will have to be saved to be associated with the encounter (and thus saved along with it).
