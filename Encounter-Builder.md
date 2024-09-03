@@ -69,6 +69,8 @@ One dropdown menu for which terrain element is in this space.  This menu are sea
 ## Bottom Section - Custom Icons
 This covers everything below the second horizontal line.  This section is for importing custom icons.  Custom icons can be imported for display in custom encounters.  Custom icons that are enabled are saved with the encounter.  Icons that are imported are saved in lib/dsbg_shuffle_custom_icon_images.  So if you want to share the editable encounter with people, you'll need to provide the custom icons too.  They are saved as [Icon Name]_[Icon size code].png.
 
+It is up to you to provide an image that doesn't have a background if that's what you want.  An easy and free way to do that is to use [GIMP](https://www.gimp.org/), just google how to do it.
+
 ### Custom Icons
 A dropdown menu of saved icons associated with this encounter.  The selected icon's data will be displayed.
 ### Delete Icon
