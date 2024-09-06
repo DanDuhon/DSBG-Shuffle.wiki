@@ -1,8 +1,17 @@
-This tab allows you to create encounters without learning a more powerful tool such as Photoshop, Gimp, or Affinity Publisher.  To be clear, any of those tools are better for making encounter cards than this tool (and templates exist for creating DSBG encounter cards), but this tool should be able to do most of what you need in perhaps a simpler format.  I don't do a lot of validation in this tool.  For example, you can easily make text that doesn't fit in its place.  A lot of this will be changing something, then checking to see what it did.
+This tab allows you to create encounters without learning a more powerful tool such as Photoshop, Gimp, or Affinity Publisher.  To be clear, any of those tools are better for making encounter cards than this tool (and templates exist for creating DSBG encounter cards), but this tool should be able to do most of what you need in perhaps a simpler format.
 
 Custom encounters will show up in your [settings](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Settings) menu so the set can be toggled on or off.  When toggled on, encounters in that set will be displayed in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters) and can be chosen as a random encounter of the appropriate level.
 
 ![image](https://github.com/user-attachments/assets/1daccc8c-49b7-454d-9193-d6ee4e8e270e)
+
+## Things To Be Aware Of
+There is not much validation being done here.  Below is an incomplete list of potential problems.
+* You can make text that is too long for the space it goes into.
+* You can have a mismatch between the selected number of tiles and the selected tile layout if you try.
+* There's nothing stopping you from putting too many of any enemy in the encounter.  Six Sentinels on one tile?  It'll let you do that.
+* There are no tool tips for keywords or icons in custom encounters.
+* If you disable a custom set in the settings and attempt to load a campaign that contains an encounter from that set, you'll be told the campaign file is invalid.
+* Multiple tiles can be marked as the starting tile, and starting nodes can be specified on multiple tiles if they are marked as starting tiles.
 
 ## Top Section
 This covers anything up to the first horizontal line.
