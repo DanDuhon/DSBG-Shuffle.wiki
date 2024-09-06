@@ -58,7 +58,7 @@ Adds text entered here to the Special Rules section (offset as needed for Keywor
 This is a dropdown menu that will show the tiles in the chosen configuration.  The configurations listed depends on the Encounter Level and Number of Tiles chosen.  This menu is searchable so you can type something in and the list will filter to items that contain what you typed in.
 
 ## Middle Section - Tile and row-specific settings
-This covers everything between the first horizontal line and the second horizontal line.  Fields are specific to a tile and row.
+This covers everything between the first horizontal line and the second horizontal line.  Fields are specific to a tile and row.  The image below shows row numbers.  Row 1 means the top row of enemies and the top row of terrain.
 
 ![image](https://github.com/user-attachments/assets/476c64c8-0862-468a-948f-0908d20effe0)
 
