@@ -12,7 +12,7 @@ There is not much validation being done here.  Below is an incomplete list of po
 * Enemies cannot be shuffled in custom encounters.  The process that generates those alternative enemies is run outside of this app and can take hours depending on the size of the encounter so it will never be part of this app.
 * Custom encounters completely disregard settings for disabled sets/enemies.
 * There are no tool tips for keywords or icons in custom encounters.
-* If you disable a custom set in the settings and attempt to load a campaign that contains an encounter from that set, you'll be told the campaign file is invalid.
+* You can load a campaign that contains a custom encounter whose set has been disabled in the settings.
 * Multiple tiles can be marked as the starting tile, and starting nodes can be specified on multiple tiles if they are marked as starting tiles.
 
 ## Top Section
