@@ -17,7 +17,7 @@ There is not much validation being done here.  Below is an incomplete list of po
 This covers anything up to the first horizontal line.
 
 ### New Encounter
-Sets all fields back to their default value (usually blank), except for custom icons.  Custom icons will have to be removed manually.
+Sets all fields back to their default value (usually blank), except for custom icons.  Custom icons will have to be removed manually (I decided this was less of a pain than recreating them).
 ### Apply Changes
 Recreate the encounter card image using all the current entries.  I know this is kind of a pain but I didn't want to recreate the image literally every time you hit a key.
 ### Load Encounter
