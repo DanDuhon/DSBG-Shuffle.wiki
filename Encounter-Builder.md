@@ -84,6 +84,8 @@ It is up to you to provide an image that doesn't have a background if that's wha
 
 ### Custom Icons
 A dropdown menu of saved icons associated with this encounter.  The selected icon's data will be displayed.
+
+Icons used elsewhere in the app (e.g. conditions) can be found in the lib\dsbg_shuffle_images\icons folder.
 ### Delete Icon
 Deletes the current icon from the list of saved icons.  Does not delete the image in lib/dsbg_shuffle_custom_icon_images.
 ### Icon Name
