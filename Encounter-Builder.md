@@ -4,6 +4,9 @@ Custom encounters will show up in your [settings](https://github.com/DanDuhon/DS
 
 ![image](https://github.com/user-attachments/assets/1daccc8c-49b7-454d-9193-d6ee4e8e270e)
 
+## Adding Custom Encounters
+You can add custom encounters without creating them yourself.  Custom encounters will be automatically detected when the app opens.  The only thing you have to do is ensure that the file is appropriately named.  The naming convention is [set name]_[encounter name]_[encounter level].jpg.  For example: `My Set_Scary Encounter_3.jpg`.  That file will be read when the app opens.  The set will be added to the settings so you can toggle it on and off.  When the set is enabled in the settings, it will show up in the encounters treeview.
+
 ## Things To Be Aware Of
 There is not much validation being done here.  Below is an incomplete list of potential problems.
 * You can make text that is too long for the space it goes into.
