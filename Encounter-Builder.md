@@ -2,7 +2,10 @@ This tab allows you to create encounters without learning a more powerful tool s
 
 Custom encounters will show up in your [settings](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Settings) menu so the set can be toggled on or off.  When toggled on, encounters in that set will be displayed in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters) and can be chosen as a random encounter of the appropriate level.
 
-![image](https://github.com/user-attachments/assets/1daccc8c-49b7-454d-9193-d6ee4e8e270e)
+![image](https://github.com/user-attachments/assets/5e1c1707-d95d-4c4b-8eba-09316a495ad4)
+
+## Legacy Support
+This feature has undergone a bunch of changes since it was initially released.  Custom encounters created in earlier versions of the app may not be compatible with the current version.  I'm sorry about that, but the incompatibility was caused by issues in the earlier versions that have since been fixed.  You can try editing the JSON file to get it to import, but you may just have to redo it.  Feel free to contact me about it because some of it may be salvageable.
 
 ## Adding Custom Encounters
 You can add custom encounters without creating them yourself.  Put them in the lib\dsbg_shuffle_custom_encounters folder.  Custom encounters will be automatically detected when the app opens.  The only thing you have to do is ensure that the file is appropriately named.  The naming convention is [set name]_[encounter name]_[encounter level].jpg.  For example: `My Set_Scary Encounter_3.jpg`.  That file will be read when the app opens.  The set will be added to the settings so you can toggle it on and off.  When the set is enabled in the settings, it will show up in the encounters treeview.
@@ -21,6 +24,8 @@ There is not much validation being done here.  Below is an incomplete list of po
 ## Top Section
 This covers anything up to the first horizontal line.
 
+![image](https://github.com/user-attachments/assets/5aa04408-e370-4820-9c6c-0a843ca75218)
+
 ### New Encounter
 Sets all fields back to their default value (usually blank), except for custom icons.  Custom icons will have to be removed manually (I decided this was less of a pain than recreating them).
 ### Apply Changes
@@ -31,6 +36,8 @@ Load an encounter file.  This has some validation around it so you likely can't 
 Saves the current encounter.  Custom encounters are saved in the lib/dsbg_shuffle_custom_encounters folder as the encounter name.  It _does not_ ask if you want to overwrite a duplicate file name so please be careful with your naming.  After saving, the time the save occurred is displayed under the button.  Custom icons that were not saved or do not have a position are not saved with the encounter.  Both the encounter data file (.json) and the card image (.jpg) are saved here.  Only the .jpg file needs to be present for the custom encounter to show up in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters).
 ### Set Name
 This is the name of the set (or expansion, if you prefer) this encounter will be grouped under in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters).
+### Empty Set Icon
+This checkbox determines whether an empty set icon is placed in the upper left of the card, in case you only want your custom icon to be the inside part and not the whole circle.
 ### Encounter Name
 The name of this encounter.  This will be what appears in the encounter list and the name used to save the encounter files.  
 ### Encounter Level
@@ -61,23 +68,19 @@ Adds text entered here to the Special Rules section (offset as needed for Keywor
 This is a dropdown menu that will show the tiles in the chosen configuration.  The configurations listed depends on the Encounter Level and Number of Tiles chosen.  This menu is searchable so you can type something in and the list will filter to items that contain what you typed in.
 
 ## Middle Section - Tile and row-specific settings
-This covers everything between the first horizontal line and the second horizontal line.  Fields are specific to a tile and row.  The image below shows row numbers.  Row 1 means the top row of enemies and the top row of terrain.
+This covers everything between the first horizontal line and the second horizontal line.  Fields are specific to a tile and row.  Which items are shown are determined by the Number of Tiles selected, as well as the Encounter Level and Tile Layout for the larger level 4 encounter tiles.
 
-![image](https://github.com/user-attachments/assets/476c64c8-0862-468a-948f-0908d20effe0)
+![image](https://github.com/user-attachments/assets/ac2396db-7775-4e81-b099-f1aa4287e557)
 
-### Selected Tile
-The tile you're currently editing.
 ### Traps
-Whether the current tile has traps.
+Whether this current tile has traps.
 ### Starting Tile
 Whether the current tile is the starting tile.
 ### Starting Nodes
 Which set of nodes are the starting nodes.  Only takes effect if the current tile is marked as the starting tile.
-### Selected Row
-The row you're currently editing.
-### Enemies Row x (x = the selected row)
+### Enemies Row
 Three dropdown menus, one for each enemy in the row.  These menus are searchable so you can type something in and the list will filter to items that contain what you typed in.
-### Terrain Row x (x = the selected row)
+### Terrain
 One dropdown menu for which terrain element is in this space.  This menu are searchable so you can type something in and the list will filter to items that contain what you typed in.
 
 ## Bottom Section - Custom Icons
@@ -87,14 +90,17 @@ It is up to you to provide an image that doesn't have a background if that's wha
 
 Icons used elsewhere in the app (e.g. conditions) can be found in the lib\dsbg_shuffle_images\icons folder.
 
+![image](https://github.com/user-attachments/assets/64cc118d-3e3b-4847-9aad-97583f1104e6)
+
 ### Custom Icons
 A dropdown menu of saved icons associated with this encounter.  The selected icon's data will be displayed.
+
 ### Delete Icon
 Deletes the current icon from the list of saved icons.  Does not delete the image in lib/dsbg_shuffle_custom_icon_images.
 ### Icon Name
 The name of the icon.
 ### Save Icon
-This saves the icon's data, adds it to the Custom Icons dropdown menu, and associates it with this encounter.  Icons that are saved and have position data are saved as part of the encounter.  The time the icon was saved is displayed to the right of the button after it has been saved.
+This saves the icon's data, adds it to the Custom Icons dropdown menu, and associates it with this encounter.  Icons that are saved and have position data are saved as part of the encounter.  The time the icon was saved is displayed to the right of the button after it has been saved.  Saving a custom icon also applies all other changes to the encounter.
 ### Icon Size
 A dropdown menu listing the size options:
 * Enemy/Terrain - Used in the section of enemy and terrain icons.
