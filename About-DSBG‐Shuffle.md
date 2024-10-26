@@ -6,6 +6,9 @@ This program is a collection of modules that can be used to enhance your experie
 # Installation
 Go to the [releases page](https://github.com/DanDuhon/DSBG-Shuffle/releases) and click on the latest version.  Download either the zip or tar.gz file.  When the download is complete, open the archive and unzip the folder inside anywhere you want.  Inside that folder you'll find DSBG-Shuffle.exe.  That will launch the program.  The program is written in Python for Windows, but [see here](https://github.com/DanDuhon/DSBG-Shuffle?tab=readme-ov-file#are-you-going-to-create-a-version-for-maclinuxandroidiphoneweb) for options for Mac/Linux.
 
+# Updating
+The easy way is to simply pull the changes.  But if you prefer to download the new releases, just replace the old files with the newly downloaded files.  That will ensure that your files (saved campaigns, custom encounters, etc.) stay.
+
 # How to use this program
 After the program loads, you'll see a window with buttons, tabs, and a list.  The first thing you should do is check out the settings.  Click the Settings menu at the top of the screen, then click View/Change Settings.  This will bring up a new window where you can tell the program which expansions you own, what characters will be playing, and more.  See [the settings page](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Settings) for more detail.
 
