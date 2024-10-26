@@ -1,6 +1,6 @@
 Here you can view encounters with shuffled enemies in it.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/b47d30c5-fdc5-4f65-9ee0-afb6348200f8)
+![image](https://github.com/user-attachments/assets/e49d5193-a121-4624-bcdf-f4dee30e5345)
 
 Encounters are grouped under their respective set/expansion and encounter level.  Clicking on an encounter name will display that encounter in the right pane.  You can also use the "Random Level x" buttons at the top if you don't want to pick an encounter yourself.  Shuffling the enemies (and treasure, depending on the encounter and settings) can be done in a few ways:
 * Clicking on the encounter card.
