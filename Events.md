@@ -1,6 +1,6 @@
 In this tab you can build and manage an event card deck.  It works like a digital deck of cards.
 
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/2e61fb15-9359-4b92-9182-ff7985098a8e)
+![image](https://github.com/user-attachments/assets/39c729a4-1d9b-4ba4-be04-30fdd679b384)
 
 I edited the Lost Envoy event slightly.  The original's last sentence reads, "When the timer token reaches the indicated value on the die, the remaining character is placed on [node attack icon]."  The use of the node attack icon doesn't make sense here, so until there is clarification from SFG I've changed the last sentence to make more sense.
 
