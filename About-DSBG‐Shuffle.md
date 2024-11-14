@@ -23,7 +23,7 @@ Next, you should explore the program to familiarize yourself with it:
 # Roadmap
 Here are my current priorities in order:
 1. Support for official content as it becomes available.
-2. Add custom community content on a per-request basis (request it [on Reddit](https://www.reddit.com/r/DarkSoulsTheBoardGame/), [on Discord](https://discord.gg/4g2wahdC3V), or [here on Github](https://github.com/DanDuhon/DSBG-Shuffle/discussions/categories/ideas).
+2. Add custom community content on a per-request basis (request it [on Reddit](https://www.reddit.com/r/DarkSoulsTheBoardGame/), [on Discord](https://discord.gg/4g2wahdC3V), or [here on Github](https://github.com/DanDuhon/DSBG-Shuffle/discussions/categories/ideas)).
 3. Nothing else right now, feature suggestions are welcome!
 
 # Buy me a coffee (or beer)
