@@ -22,6 +22,7 @@ Things that can change:
 * +1 repeat (even if they don't already have it)
 * Up to 2 conditions
 * Damage type changed from physical to magic or vice versa
+* Up to 6 added nodes for AoE cards (Death Race, Fiery Ruin, Fiery Breath, Blasted Nodes)
 
 Things that don't change:
 * Threat level
