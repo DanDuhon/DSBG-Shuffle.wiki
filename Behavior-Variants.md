@@ -1,6 +1,6 @@
 In this tab you can generate behavior variants for enemies, invaders, and bosses.  You do this by specifying the percent difficulty increase you want and then applying that modifier to one or more enemies.  You can also require or ban certain categories of modifications to more fine tune the variants.
 
-![image](https://github.com/user-attachments/assets/e88469cb-8b34-4f10-8aec-6c4906ec8499)
+![image](https://github.com/user-attachments/assets/06daa461-1ba0-4a80-b175-a71bd49de8a5)
 
 # Terminology
 * Behavior - What an enemy does during its activation.  Found either on a regular enemy's data card or on a boss/invader behavior card drawn from the behavior deck.
@@ -20,7 +20,7 @@ Things that can change:
 * Up to +4 damage
 * Up to +2 dodge difficulty
 * +1 repeat (even if they don't already have it)
-* Up to 2 conditions
+* Up to 2 conditions per attack
 * Damage type changed from physical to magic or vice versa
 * Up to 6 added nodes for AoE cards (Death Race, Fiery Ruin, Fiery Breath, Blasted Nodes)
 
@@ -75,7 +75,7 @@ This will save all locked variants to a PDF file so you can print them out.  The
 
 # FAQ
 ### Why does [boss] only go up to [max difficulty]?
-There are two types of modifications for a behavior: ones that go on the data card (defensive) and ones that go on the behavior card (offensive).  On the data card you have things like health, armor, and resist.  The rest go on the behavior card.  Some behaviors are limited in what can be added.  For example, Dancer's Blade Dance behavior can't have conditions added to it because I chose to keep the same format for how conditions are represented.  In order to avoid having defensive stats changing based on the behavior, variants are grouped by the defensive modifications, then put into buckets.  The size of the buckets are based on how many behaviors an enemy has.  These enemy buckets are equal to (5 + [number of unique behaviors])%.  For example, regular enemies have one behavior so their buckets are 5%, meaning variants that are 98% to 102% higher are all grouped into the 100% bucket.  Then, to increase variety, it includes the adjacent buckets (in the above example, the 95% and 105% buckets).  So the 100% bucket actually includes variants that are 93% to 107%.  Invaders and bosses have multiple behavior cards and they all need to have the same defensive modifications and fall into the same bucket to become an overall variant.  Those are a couple reasons why some of the upper limits seem comparatively small.
+There are two types of modifications for a behavior: ones that go on the data card (defensive) and ones that go on the behavior card (offensive).  On the data card you have things like health, armor, and resist.  The rest go on the behavior card.  In order to avoid having defensive stats changing based on the behavior, variants are grouped by the defensive modifications, then put into buckets.  The size of the buckets are based on how many behaviors an enemy has.  These enemy buckets are equal to (5 + [number of unique behaviors])%.  For example, regular enemies have one behavior so their buckets are 5%, meaning variants that are 98% to 102% higher are all grouped into the 100% bucket.  Then, to increase variety, it includes the adjacent buckets (in the above example, the 95% and 105% buckets).  So the 100% bucket actually includes variants that are 93% to 107%.  Invaders and bosses have multiple behavior cards and they all need to have the same defensive modifications and fall into the same bucket to become an overall variant.  Those are a couple reasons why some of the upper limits seem comparatively small.
 
 ### The Pursuer's 0 dodge cards have 1 dodge instead, why?
 The way I calculate enemy difficulty uses v2 rules so those 0 dodge attacks are basically not attacks since you don't even have to use stamina to dodge in v2 unless you move a node.  The difficulty of a 0 dodge attack would be.. 0, meaning I'd have no baseline with which to compare the variants.  Yes, there are items out there that prevent you from dodging at all, but the math just doesn't make sense (going from 0 dodge to 1 dodge would be an enormous damage increase).  I assume that if SFG ever re-releases The Pursuer using v2 rules, he either won't have 0 dodge attacks or they'll force you to use stamina to dodge those attacks.  If that happens I'll make the change, but for now nobody is going to have 0 dodge attacks.
