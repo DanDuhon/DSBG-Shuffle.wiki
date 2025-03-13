@@ -7,8 +7,11 @@ Custom encounters will show up in your [settings](https://github.com/DanDuhon/DS
 ## Legacy Support
 This feature has undergone a bunch of changes since it was initially released.  Custom encounters created in earlier versions of the app may not be compatible with the current version.  I'm sorry about that, but the incompatibility was caused by issues in the earlier versions that have since been fixed.
 
+## Known Issues
+An issue I've experienced is with custom icons.  Positions being wrong, coordinates and names not showing up, that sort of thing.  Thus far I've only seen this issue trying to load encounters created in previous versions of the app.  The cleanest way to fix it is to just recreate the encounter from scratch.
+
 ## Adding Custom Encounters
-You can add custom encounters without creating them yourself.  Put them in the lib\dsbg_shuffle_custom_encounters folder.  Custom encounters will be automatically detected when the app opens.  The only thing you have to do is ensure that the file is appropriately named.  The naming convention is [set name]_[encounter name]_[encounter level].jpg.  For example: `My Set_Scary Encounter_3.jpg`.  That file will be read when the app opens.  The set will be added to the settings so you can toggle it on and off.  When the set is enabled in the settings, it will show up in the encounters treeview.
+You can add custom encounters without creating them yourself.  Put them in the lib\dsbg_shuffle_custom_encounters folder.  Custom encounters will be automatically detected when the app opens.  The only thing you have to do is ensure that the file is appropriately named.  The naming convention is [set name]_[encounter name]_[encounter level].png.  For example: `My Set_Scary Encounter_3.png`.  That file will be read when the app opens.  The set will be added to the settings so you can toggle it on and off.  When the set is enabled in the settings, it will show up in the encounters treeview.
 
 ## Things To Be Aware Of
 There is not much validation being done here.  Below is an incomplete list of potential problems.
@@ -31,7 +34,7 @@ Sets all fields back to their default value (usually blank), except for custom i
 ### Delete Encounter
 Deletes the selected encounter.  If the item you deleted was the last in its category, the category will be deleted as well.
 ### Save Encounter
-Saves the current encounter.  Custom encounters are saved in the lib/dsbg_shuffle_custom_encounters folder as the encounter name.  It _does not_ ask if you want to overwrite a duplicate file name so please be careful with your naming.  After saving, the time the save occurred is displayed under the button.  Custom icons that were not saved or do not have a position are not saved with the encounter.  Both the encounter data file (.json) and the card image (.jpg) are saved here.  Only the .jpg file needs to be present for the custom encounter to show up in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters).
+Saves the current encounter.  Custom encounters are saved in the lib/dsbg_shuffle_custom_encounters folder as the encounter name.  It _does not_ ask if you want to overwrite a duplicate file name so please be careful with your naming.  After saving, the time the save occurred is displayed under the button.  Custom icons that were not saved or do not have a position are not saved with the encounter.  Both the encounter data file (.json) and the card image (.png) are saved here.  Only the .pngfile needs to be present for the custom encounter to show up in the [Encounters tab](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Encounters).
 
 ## Encounter Data Section
 ### Set Name
@@ -72,7 +75,7 @@ Adds text entered here to the Special Rules section (offset as needed for Keywor
 ### Number of Tiles
 The number of tiles in this encounter.
 ### Tile Layout
-This is a dropdown menu that will show the tiles in the chosen configuration.  The configurations listed depends on the Encounter Level and Number of Tiles chosen.  This menu is searchable so you can type something in and the list will filter to items that contain what you typed in.
+This is a dropdown menu that will show the tiles in the chosen configuration.  The configurations listed depends on the Encounter Level and Number of Tiles chosen.
 
 ## Tiles 1-3
 
