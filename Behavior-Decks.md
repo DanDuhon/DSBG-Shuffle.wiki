@@ -1,6 +1,6 @@
 In this tab you can simulate behavior decks for bosses, invaders, and Explorers mimics.
 
-<img width="1386" height="450" alt="image" src="https://github.com/user-attachments/assets/a78fd7cf-8985-4fe4-9286-3ca5b9df654d" />
+![Untitled](https://github.com/user-attachments/assets/2281f53a-d364-467b-a023-e507a6676fc7)
 
 # Behavior Decks
 Behavior decks are generated automatically and will use variants (from the [Behavior Variants](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) tab) in the following order, if they exist:
