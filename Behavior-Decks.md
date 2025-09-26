@@ -1,6 +1,6 @@
 In this tab you can simulate behavior decks for bosses, invaders, and Explorers mimics.
 
-![image](https://github.com/user-attachments/assets/a2f54020-a815-4dfb-871f-848fb0158763)
+<img width="1386" height="450" alt="image" src="https://github.com/user-attachments/assets/a78fd7cf-8985-4fe4-9286-3ca5b9df654d" />
 
 # Behavior Decks
 Behavior decks are generated automatically and will use variants (from the [Behavior Variants](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Variants) tab) in the following order, if they exist:
@@ -42,10 +42,6 @@ You can also track health using the data card on the right side of the display p
 
 _These bindings have not been tested on Linux or Mac._
 
-You can track the health of up to 8 of each regular enemy.  Only trackers for the selected enemy are displayed.
-
-![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/10201935-fe32-4e80-8187-2f5f79b6cb4c)
-
 Health tracking for The Four Kings is available below the data card.
 
 ![image](https://github.com/DanDuhon/DSBG-Shuffle/assets/49920618/4718a6dd-f9a9-4dd7-91df-711348064ba7)
@@ -62,11 +58,3 @@ Draws the next card in the behavior deck.
 Triggers [heat up](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks/_edit#heat-up).
 ## Reset Deck
 Chooses a variant, if there is one (see [variant choosing](https://github.com/DanDuhon/DSBG-Shuffle/wiki/Behavior-Decks#behavior-decks)).  Resets enemy health to its maximum value and generates a new behavior deck.
-## Add Tracker
-Adds a health tracker for the selected regular enemy.  Up to 8 trackers can be added for each regular enemy.  Trackers will be removed if:
-- a difficulty modifier is applied for the enemy
-- a variant is locked for the enemy
-- a variant is removed for the enemy
-- the deck is reset via the Reset Deck button
-## Remove Trackers
-Removes all health trackers for the selected enemy.
